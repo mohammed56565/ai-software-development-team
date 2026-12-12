@@ -1,0 +1,8 @@
+
+{
+  "dependencies": ["."],
+  "graphs": {
+    "multi_file_team": "./workflows/development_workflow.py:app"
+  },
+  "env": ".env"
+}
